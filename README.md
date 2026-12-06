@@ -396,3 +396,7 @@ python compendium_benchmark_cli.py --filter mev
 
 ## 📄 Lisans
 Bu proje [MIT Lisansı](./LICENSE) altında açık kaynak olarak sunulmaktadır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
